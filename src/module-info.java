@@ -1,0 +1,2 @@
+module multiplicacao_recursiva {
+}
